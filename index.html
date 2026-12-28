@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b1721">
+<title>Une surprise pour toi ❤️</title>
+<style>
+:root{--rose:#e7a7b5;--cream:#fff8f4;--ink:#34212a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#573344,#21151d 70%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+main{width:min(900px,92%);margin:auto;padding:34px 0 60px}
+.panel{background:rgba(255,248,244,.96);color:var(--ink);border-radius:24px;padding:clamp(24px,5vw,52px);box-shadow:0 20px 70px #100a0d88}
+.center{text-align:center}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#9c6879}
+h1{font-size:clamp(34px,7vw,58px);font-weight:normal;margin:14px 0}
+.sub{font:15px/1.7 Arial,sans-serif;color:#775d66}
+input{width:100%;max-width:330px;padding:15px 18px;border:1px solid #d9b8c2;border-radius:12px;background:white;font-size:18px;text-align:center;letter-spacing:.25em;color:var(--ink);margin:18px auto 10px;display:block}
+button{border:0;border-radius:999px;background:#713c53;color:white;padding:14px 28px;font-size:15px;cursor:pointer}
+button:hover{background:#542a3c}
+#error{color:#a52c4b;font:13px Arial,sans-serif;min-height:20px}
+.hidden{display:none!important}
+.heart{font-size:30px;color:#b66b83}
+.letter{font-size:17px;line-height:1.9;white-space:pre-line;margin-top:28px}
+.signature{font-size:24px;color:#8b4e65;margin-top:26px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:28px}
+.gallery img{width:100%;height:100%;max-height:520px;object-fit:cover;border-radius:15px;box-shadow:0 8px 22px #3a1c2922}
+.gallery img:first-child{grid-column:span 2;max-height:620px}
+.caption{text-align:center;font:12px Arial,sans-serif;color:#8a6c76;margin-top:22px}
+hr{border:0;border-top:1px solid #ead8de;margin:30px 0}
+@media(max-width:560px){.gallery{grid-template-columns:1fr 1fr;gap:8px}.gallery img{border-radius:10px}.letter{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<section class="panel center" id="gate">
+<div class="heart">♥</div>
+<div class="eyebrow">Une petite surprise rien que pour toi</div>
+<h1>Pour ma chérie</h1>
+<p class="sub">Il y a des souvenirs qu'on garde précieusement,<br>et des mots qu'on aimerait te faire découvrir.</p>
+<p class="sub">Entre notre petit code secret pour ouvrir ton cadeau.</p>
+<input id="code" type="password" inputmode="numeric" placeholder="••••" maxlength="20" aria-label="Code secret">
+<button id="unlock">Ouvrir ma surprise ♥</button>
+<div id="error" role="status"></div>
+</section>
+<section class="panel hidden" id="gift">
+<div class="center">
+<div class="heart">♥</div>
+<div class="eyebrow">À toi, mon amour</div>
+<h1>Bonne année, ma chérie</h1>
+</div>
+<div class="letter">Ma chérie, ❤️
+
+Une nouvelle année commence, et une fois encore, je suis heureux de pouvoir l’accueillir en t’ayant dans ma vie. Quand je repense à tout ce qu’on a vécu, aux beaux moments, aux difficultés, aux rires, aux désaccords et à tous ces souvenirs qui nous appartiennent, je réalise à quel point notre histoire compte pour moi.
+
+Bientôt cinq ans… Cinq années que nos chemins se sont croisés, cinq années de souvenirs, d’apprentissage, d’amour et de moments qui ont contribué à faire de nous les personnes que nous sommes aujourd’hui. Et malgré le temps, la distance et les défis que la vie nous impose parfois, il y a toujours cette envie de continuer à avancer avec toi.
+
+Pour cette nouvelle année, je ne te souhaite pas seulement du bonheur. Je te souhaite la paix du cœur, la réussite dans tout ce que tu entreprendras, une santé de fer, des sourires sincères et la réalisation de tous ces rêves que tu gardes précieusement en toi.
+
+J’espère qu’on saura continuer à grandir ensemble, à mieux nous comprendre, à nous soutenir et surtout à ne jamais oublier pourquoi nous avons choisi de nous aimer.
+
+Je ne sais pas exactement ce que cette année nous réserve, mais j’espère qu’elle nous offrira encore de belles pages à écrire ensemble. Je veux encore découvrir de nouvelles facettes de toi, rire avec toi pour des choses insignifiantes, partager des projets et créer des souvenirs qu’on racontera un jour avec nostalgie.
+
+Merci d’être une partie de mon histoire. Je prie Allah de protéger notre amour, de mettre de la baraka dans notre relation et de nous guider vers ce qui est meilleur pour nous.
+
+Bonne année, mon amour. ❤️
+
+Je t’aime, et j’espère que ce ne sera qu’une nouvelle année parmi toutes celles qu’il nous reste à vivre et à partager ensemble. ❤️</div>
+<div class="signature center">Avec tout mon amour ♥</div>
+<hr>
+<div class="center">
+<div class="eyebrow">Quelques instants de nous</div>
+<h1 style="font-size:clamp(28px,5vw,42px)">Nos souvenirs</h1>
+<p class="sub">Chaque photo raconte un petit morceau de notre histoire.</p>
+</div>
+<div class="gallery">
+<img src="photos/photo-1.jpeg" alt="Souvenir 1" loading="lazy">
+<img src="photos/photo-2.jpeg" alt="Souvenir 2" loading="lazy">
+<img src="photos/photo-3.webp" alt="Souvenir 3" loading="lazy">
+<img src="photos/photo-4.webp" alt="Souvenir 4" loading="lazy">
+<img src="photos/photo-5.jpeg" alt="Souvenir 5" loading="lazy">
+<img src="photos/photo-6.webp" alt="Souvenir 6" loading="lazy">
+<img src="photos/photo-7.webp" alt="Souvenir 7" loading="lazy">
+</div>
+<div class="caption">Fait avec amour, rien que pour toi. ❤️</div>
+</section>
+</main>
+<script>
+const secretCode = "1005";
+const input = document.getElementById("code");
+const gate = document.getElementById("gate");
+const gift = document.getElementById("gift");
+const error = document.getElementById("error");
+function unlock(){
+  if(input.value.trim() === secretCode){
+    gate.classList.add("hidden");
+    gift.classList.remove("hidden");
+    window.scrollTo({top:0,behavior:"smooth"});
+  } else {
+    error.textContent = "Ce n’est pas le bon code… essaie encore ❤️";
+    input.value = "";
+    input.focus();
+  }
+}
+document.getElementById("unlock").addEventListener("click",unlock);
+input.addEventListener("keydown",e=>{if(e.key==="Enter")unlock()});
+</script>
+</body>
+</html>
